@@ -1,0 +1,1 @@
+How to get in to the app console ?
